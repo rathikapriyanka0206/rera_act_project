@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-paper: #F7F5F0;
+  --color-card: #FFFFFF;
+  --color-parchment: #F3EFEA;
+  --color-vellum: #FAF8F5;
+  --color-footer: #EFECE6;
+  --color-border-hairline: #DCD8D0;
+  --color-border-dark: #1C2024;
+  --color-accent: #8E2800;
+  --color-accent-dark: #6E1F00;
+  --color-ink: #1C2024;
+  --color-ink-muted: #646A72;
+  --color-verified: #1B663E;
+  --color-caution: #9A6300;
+  --color-critical: #8E2800;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F7F5F0;
+    color: #1C2024;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes radar-sweep {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes ocr-scan {
+  0%, 100% {
+    transform: translateY(0%);
+    opacity: 0.75;
+  }
+  50% {
+    transform: translateY(100%);
+    opacity: 1;
+  }
+}
+
+.animate-radar-sweep {
+  animation: radar-sweep 8s linear infinite;
+}
+
+.animate-ocr-scan {
+  animation: ocr-scan 3.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-radar-sweep,
+  .animate-ocr-scan {
+    animation: none;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "RERA TRACK",
+  "description": "Tamil Nadu Real Estate Regulatory Compliance and Financial Monitoring Platform — Academic RegTech & FinTech Prototype",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

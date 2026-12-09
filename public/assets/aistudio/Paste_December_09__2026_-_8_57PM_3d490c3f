@@ -1,0 +1,1378 @@
+# MASTER DEVELOPMENT PROMPT — RERA TRACK
+
+## 1. PROJECT IDENTITY
+
+Build and refine an advanced, fully functional, visually distinctive web application named:
+
+**RERA TRACK**
+
+**Full name:** Tamil Nadu Real Estate Regulatory Compliance and Financial Monitoring Platform.
+
+**Project domain:** Real Estate + RegTech + FinTech.
+
+**Primary objective:**
+
+Develop a unified digital platform that helps real-estate stakeholders identify applicable regulatory requirements, organise supporting evidence, verify submitted documents, monitor compliance activities, identify potential risks, track financial evidence and complete corrective actions.
+
+This is an academic final-year B.Com Financial Technology project.
+
+The platform must demonstrate how regulatory technology can improve the organisation and monitoring of real-estate regulatory activities in Tamil Nadu.
+
+IMPORTANT:
+- Do not present RERA TRACK as a government application.
+- Do not present it as TNRERA.
+- Do not claim that it grants project registration, approvals or legal certification.
+- Do not claim that it processes or holds actual payments.
+- All generated demo reports must be labelled as platform-generated academic prototype reports.
+
+## 2. CREATOR AND ADMIN IDENTITY
+
+Display the following details in the About, Contact, Admin Profile and footer sections:
+
+Project Creator and Platform Administrator:
+**Rathika Priyanka S A**
+
+Email:
+rathikapriyanka0206@gmail.com
+
+Phone:
+66660 99880
+
+Role:
+Project Creator / Platform Administrator
+
+The creator is the administrator of the RERA TRACK prototype, not a TNRERA officer or government representative.
+
+Do not use the creator's personal contact information as a login credential, password, API key or authentication secret.
+
+Display contact details on the public Contact page and About page only where appropriate. Do not expose them unnecessarily on every dashboard.
+
+## 3. FIRST TASK — INSPECT THE EXISTING APPLICATION
+
+Before making changes:
+
+1. Inspect the complete existing codebase.
+2. Identify the existing pages, routes, components, authentication, database and current functions.
+3. Preserve all working functionality.
+4. Preserve existing user records and sample data wherever possible.
+5. Do not create duplicate dashboards or duplicate modules.
+6. Do not remove existing OTP, login, role selection, property information, document upload or other working functions.
+7. Refactor the existing application into the architecture specified below.
+8. Implement actual navigation and connected functionality, not static decorative pages.
+
+If a backend service or database is already configured, reuse it.
+
+If no backend exists, implement a suitable persistent database and secure authentication using the existing supported technology.
+
+Do not expose API keys or service credentials in client-side code.
+
+## 4. VISUAL DESIGN SYSTEM
+
+Create a premium, futuristic, professional RegTech platform.
+
+### Overall visual direction
+
+Use:
+- Deep black and charcoal backgrounds.
+- Dark graphite panels.
+- Muted silver and white text.
+- Signal red for important alerts.
+- Small green accents for verified/completed states.
+- Amber for warnings.
+- Thin borders and controlled glass effects.
+- Angular, technical typography.
+- Subtle motion and interactive data visualisations.
+
+Suggested palette:
+- Background: #080A0D
+- Secondary background: #101419
+- Card background: #151B21
+- Border: #29313A
+- Primary red: #E0182D
+- Secondary red: #A70F22
+- Text: #F4F5F6
+- Muted text: #9AA4AF
+- Success: #35B879
+- Warning: #E6A23C
+- Critical: #EF4444
+
+Avoid:
+- Purple themes.
+- Generic blue corporate dashboards.
+- Excessive gradients.
+- Cartoon illustrations.
+- Large empty dashboard cards.
+- Repeated stock images.
+- Unnecessary 3D objects.
+- Oversized decorative headings.
+
+### Typography
+
+Use a professional geometric sans-serif font such as Inter, Manrope or equivalent.
+
+Use consistent typography across desktop, tablet and mobile.
+
+### Application layout
+
+Create:
+- Fixed collapsible left sidebar.
+- Top navigation bar.
+- Project selector.
+- User profile and notification menu.
+- Breadcrumb navigation.
+- Main content area.
+- Right-side contextual information panel where useful.
+- Responsive mobile navigation.
+
+The interface must feel like a professional regulatory intelligence workstation.
+
+## 5. FEATURE VISUALS AND IMAGE REQUIREMENTS
+
+IMPORTANT: I want actual feature-specific visuals inside the application.
+
+Do not only show an image in the landing page. Every important feature should have its own relevant visual identity inside its module.
+
+Generate original image assets where supported. Otherwise create original SVG/CSS illustrations and animated visual components.
+
+Do not use one generic image repeatedly across all modules.
+
+Use the following visual references and implement them as actual UI components.
+
+### A. Risk Intelligence Radar
+
+Create a distinctive animated radar visual.
+
+Visual characteristics:
+- Circular radar grid.
+- Rotating scanning beam.
+- Multiple detected risk points.
+- Red and amber warning signals.
+- Concentric rings.
+- Subtle pulsing indicators.
+- Risk severity labels.
+- Interactive hover details.
+
+Show this in:
+- Risk Alerts dashboard.
+- Overall risk overview.
+- Project risk detail panel.
+
+The radar must display real risk records from the selected project, not random decorative points.
+
+If there are no risk records, show an empty-state radar labelled "No active risk signals".
+
+### B. Project Management Visual
+
+Create a technical architectural blueprint illustration:
+- Building outline.
+- Plot boundaries.
+- Floor and apartment grid.
+- Project location indicator.
+- Project progress timeline.
+
+Use it in Project Overview and Project Lifecycle.
+
+### C. Regulatory Intelligence Visual
+
+Create an original legal intelligence illustration:
+- Digital legal document.
+- Central Act and Tamil Nadu Rules.
+- Connected requirement nodes.
+- Rule-to-evidence relationship lines.
+- Highlighted applicable provisions.
+
+Use it in Regulatory Intelligence.
+
+### D. Document Verification Visual
+
+Create an OCR scanning illustration:
+- Document preview.
+- Scanning line.
+- Extracted text fields.
+- Field comparison indicators.
+- Mismatch highlights.
+- Verified and review states.
+
+Use it in Document Verification.
+
+### E. Financial Compliance Visual
+
+Create a financial monitoring illustration:
+- Separate project account concept.
+- Fund allocation chart.
+- Expenditure breakdown.
+- Certificate indicators.
+- Withdrawal evidence timeline.
+
+Do not depict RERA TRACK as a bank or payment processor.
+
+### F. Compliance Monitoring Visual
+
+Create a compliance progress visual:
+- Circular progress gauge.
+- Completed requirements.
+- Pending requirements.
+- Overdue requirements.
+- Requires Review indicators.
+
+Values must be calculated from the real stored project checks.
+
+### G. Reports and Disclosures Visual
+
+Create an analytics/report illustration:
+- Regulatory report pages.
+- Bar chart.
+- Project progress chart.
+- Disclosure completion.
+- Audit timeline.
+
+### H. Property Information Visual
+
+Use architectural photography or original real-estate illustrations:
+- Apartment buildings.
+- Residential layouts.
+- Property cards.
+- Location and project information.
+
+Use distinct imagery for different projects.
+
+### I. Blockchain Evidence Visual
+
+Create a technical chain illustration:
+- Document hash.
+- Previous version.
+- Current version.
+- Timestamp.
+- Integrity verification status.
+
+Do not claim blockchain proves document authenticity.
+
+### Image asset rules
+
+1. Use original generated visuals where image-generation functionality is available.
+2. Store reusable image assets locally or in the application's supported asset storage.
+3. Optimise images for web performance.
+4. Use appropriate alt text.
+5. Use consistent aspect ratios.
+6. Use responsive image containers.
+7. Do not use inaccessible external image URLs.
+8. Do not use government logos or official TNRERA seals in a way that suggests endorsement.
+9. Dynamic charts and radar indicators must use actual application data.
+10. Static illustrations must not pretend to be interactive controls.
+
+## 6. COMPLETE APPLICATION ENTRY FLOW
+
+Implement the following sequence:
+
+1. Public Home Page.
+2. About RERA TRACK.
+3. Features and Legal Framework.
+4. Sign Up.
+5. Sign In.
+6. Email/mobile verification and demo OTP.
+7. Privacy Policy and Terms acceptance.
+8. Role selection.
+9. Role-based dashboard.
+10. Project selection or creation.
+
+Keep the existing authentication functionality where it works.
+
+The role choices are:
+- Builder / Promoter.
+- Buyer / Allottee.
+- Admin.
+
+Do not allow users to access another role's restricted data by changing a dropdown or URL.
+
+Implement server-side role and permission checks.
+
+## 7. DASHBOARD — FOUR FOUNDATIONS
+
+Show these four foundations prominently:
+
+1. Transparency.
+2. Accountability.
+3. Financial Discipline.
+4. Consumer Protection.
+
+Each foundation must open a page or relevant dashboard section.
+
+Dashboard cards should show:
+- Total projects.
+- Active projects.
+- Requirements completed.
+- Requirements pending.
+- Overdue activities.
+- Documents requiring review.
+- Active risk alerts.
+- Financial evidence status.
+- Recent activity.
+- Project progress.
+
+Do not use hardcoded dashboard values once real project data exists.
+
+Include an empty state for new accounts.
+
+## 8. MODULE 1 — PROJECT MANAGEMENT
+
+This must be the first main working module after the dashboard.
+
+Purpose: Create, select and manage real-estate projects before regulatory checks are performed.
+
+Subsections:
+
+1. Project Overview.
+2. Create New Project.
+3. Project Basic Information.
+4. Promoter Information.
+5. Land Details.
+6. Project Configuration.
+7. Approval Information.
+8. Registration Details.
+9. Project Lifecycle.
+10. Project Milestones.
+11. Project Edit History.
+
+Project information fields:
+- Project name.
+- Project type.
+- Project address.
+- District.
+- State.
+- PIN code.
+- Survey number.
+- Land extent.
+- Promoter name.
+- Company information.
+- Apartment/plot details.
+- Blocks and floors.
+- Approved parking information.
+- Planning approval information.
+- Building approval information.
+- Applicable NOC information.
+- Registration number.
+- Registration date.
+- Registration validity.
+- Expected completion.
+- Actual progress.
+- Current project stage.
+
+Project lifecycle stages:
+- Pre-registration.
+- Registration submitted.
+- Registered.
+- Construction.
+- Completion.
+- Handover.
+
+Allow the builder to create a new project or select an existing one.
+
+The buyer can search and select a project but cannot edit promoter-controlled information.
+
+Display the selected project consistently throughout the application.
+
+When the selected project changes, all relevant modules must load the correct project's records.
+
+Legal references:
+- Central Act Sections 3–7.
+- TN Rules 2–8.
+
+A project created in RERA TRACK must not be represented as officially registered with TNRERA.
+
+## 9. MODULE 2 — REGULATORY INTELLIGENCE
+
+This module comes after Project Management.
+
+Purpose: Identify relevant regulatory requirements according to project facts, user role, project stage and applicable legal provisions.
+
+Subsections:
+
+1. Regulatory Library.
+2. Act and Rule Explorer.
+3. Project-Specific Rule Identification.
+4. Role-Based Requirements.
+5. Stage-Based Requirements.
+6. Requirement Explanation.
+7. Required Evidence Mapping.
+8. Compliance Checklist Generator.
+9. Effective Date and Version History.
+10. Regulatory Amendment Impact Simulator.
+
+Legal framework:
+
+A. Central legislation:
+Real Estate (Regulation and Development) Act, 2016.
+
+B. Tamil Nadu subordinate legislation:
+Tamil Nadu Real Estate (Regulation and Development) Rules, 2017.
+
+C. Regulator:
+Tamil Nadu Real Estate Regulatory Authority (TNRERA).
+
+D. Platform:
+RERA TRACK — independent academic prototype.
+
+Clearly distinguish Act Sections from Tamil Nadu Rules.
+
+Implement the following reference mapping:
+
+Central Act:
+- Section 3 — Prior registration.
+- Section 4 — Application and registration documents.
+- Section 5 — Grant of registration.
+- Section 6 — Extension.
+- Section 7 — Revocation.
+- Section 11 — Promoter duties.
+- Section 12 — Advertisement and prospectus accuracy.
+- Section 13 — Agreement for sale.
+- Section 14 — Adherence to sanctioned plans.
+- Section 17 — Transfer of title and common areas.
+- Section 18 — Refund, interest and compensation.
+- Section 19 — Allottee rights and duties.
+- Section 31 — Complaints.
+
+Tamil Nadu Rules:
+- Rule 1 — Short title and commencement.
+- Rule 2 — Definitions.
+- Rule 3 — Project registration information and documents.
+- Rule 4 — Existing/ongoing project disclosures.
+- Rule 5 — Withdrawal from separate account and professional certificates.
+- Rule 6 — Grant or rejection of registration.
+- Rule 7 — Extension.
+- Rule 8 — Revocation.
+- Rule 9 — Agreement for Sale and Construction Agreement.
+- Rule 10 — Association and handover.
+- Rules 11–16 — Real-estate agent requirements.
+- Rule 17 — Information to be published on the Authority's website.
+- Rule 18 — Interest.
+- Rule 19 — Refund.
+
+Do not treat every rule as applicable to every project.
+
+Do not show agent rules as builder requirements unless the Agent role is enabled.
+
+Every rule entry must contain:
+- Provision number.
+- Legal title.
+- Plain-language explanation.
+- Responsible role.
+- Applicable stage.
+- Required evidence.
+- Applicability condition.
+- Legal source.
+- Effective date/version.
+- Related checklist.
+
+Implement project-specific rule filtering.
+
+Example:
+A builder creates a new project at pre-registration stage.
+
+The engine identifies relevant Section 4 and TN Rule 3 requirements and sends the user to the document checklist.
+
+Do not fabricate legal provisions.
+
+If a provision has not been verified, label it "Pending legal verification" rather than inventing a rule.
+
+### Regulatory amendment simulator
+
+Allow an administrator to create a hypothetical regulatory change.
+
+Display:
+"DEMO — NOT AN OFFICIAL GOVERNMENT AMENDMENT."
+
+Show:
+- Hypothetical change.
+- Affected rules.
+- Affected document requirements.
+- Affected projects.
+- Potential compliance impact.
+- Suggested workflow changes.
+
+Never present a simulated amendment as a real government notification.
+
+## 10. MODULE 3 — DOCUMENT MANAGEMENT AND VERIFICATION
+
+Purpose: Organise and verify project-related evidence.
+
+Subsections:
+
+1. Document Library.
+2. Document Requirement Checklist.
+3. Sample Document Centre.
+4. Document Upload.
+5. Document Classification.
+6. OCR Text Extraction.
+7. AI-Assisted Document Analysis.
+8. Smart Cross-Verification.
+9. Document Completeness Check.
+10. Document Integrity Check.
+11. Verification Results.
+12. Document Version History.
+13. Human Review Queue.
+
+### Document categories
+
+Builder pre-registration documents:
+
+- Promoter PAN — Rule 3(1)(a).
+- Previous financial year's audited balance sheet — Rule 3(1)(b).
+- Land title deed — Rule 3(1)(c).
+- Encumbrance details — Rule 3(1)(d).
+- Landowner consent, where applicable — Rule 3(1)(e).
+- Joint Development Agreement, where applicable — Rule 3(1)(e).
+- Landowner title documents, where applicable — Rule 3(1)(e).
+- Project coordinates — Rule 3(1)(f).
+- Approved building/layout plan — Rule 3(1)(g).
+- Planning/building approval — Rule 3(1)(g).
+- Applicable NOCs — Rule 3(1)(g).
+- Approved parking details — Rule 3(1)(h).
+- Technical drawings — Rule 3(1)(i).
+- Applicable registration forms and declarations.
+
+Existing project documents:
+- Registration information.
+- Completion percentage.
+- Carpet-area information.
+- Plot-area information.
+
+Financial evidence:
+- Separate project bank account evidence.
+- Bank statements.
+- Engineer certificate.
+- Architect certificate.
+- Chartered Accountant certificate.
+- Withdrawal and expenditure records.
+
+Agreement and handover:
+- Agreement for Sale.
+- Construction Agreement, where applicable.
+- Allotment Letter.
+- Payment receipts.
+- Completion Certificate.
+- Possession communication.
+- Association and common-area handover records.
+
+Buyer records:
+- Allotment Letter.
+- Agreement.
+- Payment receipts.
+- Bank confirmations.
+- Demand letters.
+- Correspondence.
+- Possession records.
+- Defect photographs.
+- Complaint-related evidence.
+
+Clearly classify documents as:
+- Statutory requirement.
+- Conditional requirement.
+- Supporting evidence.
+- Optional platform information.
+
+Do not incorrectly describe every buyer record as a statutory upload.
+
+### Sample document centre
+
+Create fictional documents for demonstration.
+
+Every sample must:
+- Have a visible SAMPLE / DEMO watermark.
+- Use fictional names and fictional details.
+- Never contain actual identity numbers, real bank account numbers or personal property records.
+- Have a document preview.
+- Have a relevant legal reference.
+- Have a sample download/view action.
+
+### OCR workflow
+
+1. User uploads PDF or image.
+2. System checks the file.
+3. OCR extracts readable text.
+4. AI-assisted analysis identifies selected fields.
+5. Extracted fields are shown to the user.
+6. User confirms or corrects extracted values.
+7. Cross-verification compares document information with project records.
+8. The platform generates a result.
+9. A flagged result enters the human review queue.
+
+Possible extracted fields:
+- Project name.
+- Promoter name.
+- Survey number.
+- Land extent.
+- Dates.
+- Registration number.
+- Address.
+
+Verification outcomes:
+- Passed configured checks.
+- Missing information.
+- Potential mismatch.
+- Unreadable document.
+- Requires human review.
+
+Do not claim OCR or AI can authenticate a land title, signature, government approval or document issuer.
+
+### Blockchain evidence integrity
+
+Store:
+- File hash.
+- File version.
+- Upload timestamp.
+- User reference.
+- Previous hash/reference.
+- Integrity comparison result.
+
+Show whether the uploaded file matches the previously stored hash.
+
+Explain that a matching hash establishes file integrity relative to the stored version, not the truth or legal authenticity of the document.
+
+## 11. MODULE 4 — FINANCIAL COMPLIANCE CENTRE
+
+Purpose: Organise financial evidence for builders and buyers.
+
+### A. Builder Financial Monitoring
+
+Subsections:
+1. Separate Project Account.
+2. Bank Account Information.
+3. Bank Statement Upload.
+4. Deposit and Withdrawal Records.
+5. Project Expenditure Tracking.
+6. Engineer Certificate.
+7. Architect Certificate.
+8. CA Certificate.
+9. Withdrawal Monitoring.
+10. Financial Evidence Report.
+
+Legal references:
+- Central Act Section 4(2)(l)(D).
+- TN Rule 5.
+
+The separate account and 70% deposit requirement must be attributed to Section 4(2)(l)(D), not incorrectly attributed to TN Rule 5.
+
+Rule 5 covers withdrawal-related procedures and professional certification.
+
+Do not present this module as a payment aggregator, escrow account, bank or wallet.
+
+### B. Buyer Financial Monitoring
+
+Subsections:
+1. Payment Schedule.
+2. Payment Register.
+3. Receipt Management.
+4. Demand Letter Tracking.
+5. Payment Reconciliation.
+6. Interest Calculator.
+7. Refund Tracker.
+8. Buyer Financial Report.
+
+Relevant provisions:
+- Central Act Sections 13, 18 and 19.
+- TN Rules 18 and 19, where applicable.
+
+Calculators must show their assumptions and inputs.
+
+Display "Indicative calculation — verify applicable legal circumstances."
+
+Do not promise that every refund is automatically due in 90 days without checking the legal circumstances.
+
+Do not transfer money or store payment credentials.
+
+## 12. MODULE 5 — COMPLIANCE MONITORING
+
+Subsections:
+
+1. Overall Compliance Dashboard.
+2. Rule-Wise Monitoring.
+3. Document Compliance.
+4. Financial Compliance Status.
+5. Disclosure Monitoring.
+6. Deadline Monitoring.
+7. Lifecycle Compliance.
+8. Compliance History.
+9. Reverification.
+
+Use four status categories:
+
+- Completed.
+- Pending.
+- Overdue.
+- Requires Review.
+
+Calculate status from stored evidence, configured conditions and dates.
+
+Do not create fake compliance scores.
+
+Every status must have:
+- Related provision.
+- Requirement.
+- Evidence.
+- Last checked date.
+- Result.
+- Responsible role.
+- Corrective action, if necessary.
+
+## 13. MODULE 6 — RISK ALERTS AND CORRECTIVE ACTIONS
+
+Subsections:
+
+1. Risk Dashboard.
+2. Missing Document Alerts.
+3. Document Mismatch Alerts.
+4. Financial Risk Alerts.
+5. Deadline Alerts.
+6. Rule-Based Risk Scoring.
+7. Risk Classification.
+8. Corrective Action Centre.
+9. Action Assignment.
+10. Corrective Evidence Upload.
+11. Recheck and Risk Recalculation.
+12. Risk History.
+
+### Risk scoring
+
+Use:
+
+Risk Score = Likelihood × Impact.
+
+Both values range from 1 to 5.
+
+Internal prototype categories:
+- 1–4: Low.
+- 5–9: Medium.
+- 10–16: High.
+- 17–25: Critical.
+
+Label them:
+"RERA TRACK Internal Prototype Risk Categories — Not Official TNRERA Ratings."
+
+### Radar interface
+
+Create a large interactive radar visual.
+
+It must:
+- Display actual project risks.
+- Use concentric scanning rings.
+- Show risk points according to severity.
+- Show a scanning animation.
+- Open a detail panel when a risk point is selected.
+- Show related provision, evidence and corrective action.
+- Support filtering by project, category and severity.
+
+If there are no risks, show a clean empty state.
+
+### Corrective action example
+
+Missing document → Applicable rule → Pending requirement → Risk alert → Assigned builder action → Corrected upload → Reverification → Updated status.
+
+## 14. MODULE 7 — REGULATORY DISCLOSURES AND REPORTS
+
+Subsections:
+
+1. Project Disclosure Centre.
+2. Registration Information.
+3. Quarterly Information Tracker.
+4. Apartment/Plot Booking Details.
+5. Construction Progress Records.
+6. Approval and Modification Records.
+7. Disclosure Completeness Check.
+8. Compliance Report Generator.
+9. Financial Report Generator.
+10. Risk Report Generator.
+11. Audit Trail.
+12. Download and Export.
+
+Relevant provisions:
+- Central Act Section 11.
+- Other applicable Act provisions.
+- TN Rule 17.
+
+Clearly distinguish the Authority's website publication requirements under Rule 17 from promoter duties under Section 11.
+
+### Report contents
+
+Generate reports containing:
+- Project details.
+- Promoter details.
+- Selected Act Sections and TN Rules.
+- Applicable requirements.
+- Document checklist.
+- Uploaded evidence list.
+- OCR extraction summary.
+- Cross-verification results.
+- Compliance statuses.
+- Financial evidence status.
+- Risk alerts.
+- Corrective action history.
+- Disclosure status.
+- Audit trail.
+- Report generation timestamp.
+
+Support PDF and spreadsheet export where possible.
+
+Every report must include:
+
+"RERA TRACK — Platform-generated academic prototype report. Not an official TNRERA certificate, registration, approval, legal opinion or compliance determination."
+
+## 15. MODULE 8 — PROPERTY INFORMATION
+
+Subsections:
+
+1. Property Search.
+2. Project Listing.
+3. Project Details.
+4. Registration Information.
+5. Approval Information.
+6. Property Details.
+7. Disclosure Information.
+8. Buyer Document Access.
+9. Buyer Enquiry.
+
+Use actual stored demo project data.
+
+Show:
+- Project name.
+- Location.
+- Builder information.
+- Registration information.
+- Available property details.
+- Approval information.
+- Progress information.
+- Relevant disclosures.
+
+Distinguish verified public references from user-entered or sample data.
+
+Property listing is a supporting feature. The main purpose of the application must remain regulatory compliance monitoring.
+
+## 16. ADMIN MODULE
+
+Create a separate administrator dashboard.
+
+Subsections:
+1. Admin Dashboard.
+2. User Management.
+3. Role and Permission Management.
+4. Project Management.
+5. Regulatory Database Management.
+6. Rule Mapping Management.
+7. Document Review Queue.
+8. Sample Data Management.
+9. Risk Alert Review.
+10. Audit Log Management.
+11. Report Management.
+12. Platform Settings.
+
+The platform administrator is:
+
+Rathika Priyanka S A
+
+Email: rathikapriyanka0206@gmail.com
+
+Phone: 66660 99880
+
+Do not create an insecure hardcoded admin password.
+
+Use secure account setup and server-side permissions.
+
+Admin is not a TNRERA official.
+
+## 17. AI REGULATORY ASSISTANT
+
+Create an integrated assistant accessible from all main modules.
+
+Capabilities:
+- Explain relevant Act Sections and TN Rules.
+- Explain why a requirement applies.
+- Explain what evidence is required.
+- Explain a document verification result.
+- Explain risk alerts.
+- Suggest corrective steps.
+- Explain indicative interest and refund calculations.
+- Help buyers understand project information.
+
+Use the verified regulatory reference database as the primary knowledge source.
+
+Do not invent legal provisions.
+
+For uncertain questions, say that the information requires legal verification.
+
+Do not claim to provide professional legal advice.
+
+The assistant must respect role permissions and must not expose another user's private documents.
+
+## 18. PRIVACY POLICY — INDIA DPDP FRAMEWORK
+
+Create a dedicated Privacy Policy page accessible:
+- From the public footer.
+- During registration.
+- From account settings.
+- From the login page.
+
+Title:
+"RERA TRACK — Privacy Policy and Personal Data Protection Notice"
+
+The policy must explain the platform's handling of digital personal data with reference to:
+
+1. Digital Personal Data Protection Act, 2023.
+2. Digital Personal Data Protection Rules, 2025.
+3. Applicable commencement notifications and amendments.
+4. Other applicable Indian legal requirements, where relevant.
+
+IMPORTANT LEGAL ACCURACY:
+The DPDP Act and Rules have phased commencement. Do not state that all provisions are currently in force merely because the Act and Rules have been published.
+
+Display the applicable commencement status and review the official MeitY notifications before representing a provision as operative.
+
+For the academic prototype, describe the privacy controls as privacy-by-design measures aligned with the DPDP framework. Do not claim formal certification or full statutory compliance.
+
+### Privacy Policy sections
+
+A. About RERA TRACK
+Explain the application's purpose and identity.
+
+B. Platform Operator / Contact
+Project Creator and Platform Administrator:
+Rathika Priyanka S A
+Email: rathikapriyanka0206@gmail.com
+Phone: 66660 99880
+
+Clearly explain that the creator is the project administrator, not TNRERA.
+
+C. Categories of Data Collected
+- Name.
+- Email address.
+- Phone number.
+- Account and role information.
+- Project details.
+- Property-related information.
+- Uploaded documents.
+- Payment records entered by users.
+- Verification results.
+- Login and security logs.
+- User support messages.
+
+Do not collect unnecessary personal information.
+
+D. Purpose of Processing
+- Account creation.
+- Authentication.
+- Role-based access.
+- Project management.
+- Regulatory requirement mapping.
+- Document verification.
+- Financial evidence monitoring.
+- Risk alerts.
+- Report generation.
+- User support.
+- Application security.
+
+E. Consent and User Notice
+Display a clear, understandable privacy notice.
+
+Explain what data is collected and why.
+
+Do not use pre-ticked optional consent boxes.
+
+Do not combine unrelated optional consent with necessary account functions.
+
+Provide separate choices for optional analytics, communications or other optional processing where applicable.
+
+F. Data Storage and Security
+Describe:
+- Secure authentication.
+- Role-based access.
+- Encryption in transit.
+- Appropriate encryption at rest where supported.
+- Restricted administrative access.
+- File access controls.
+- Audit logs.
+- Backup and recovery.
+- Security incident handling.
+
+Do not claim a security feature is implemented unless it actually exists.
+
+G. Data Sharing
+Explain when information may be shared with:
+- Hosting providers.
+- Authentication providers.
+- OCR/AI service providers.
+- Other authorised technical service providers.
+- Legal authorities where legally required.
+
+Do not claim data is shared with TNRERA automatically.
+
+Do not sell user personal data.
+
+H. Data Retention and Deletion
+Explain the retention approach.
+
+Retain data only as long as required for the stated purpose or legal obligations.
+
+Provide account deletion and data deletion request mechanisms subject to lawful retention requirements.
+
+I. User Rights and Requests
+Provide mechanisms to request:
+- Access to available personal information.
+- Correction.
+- Erasure, where applicable.
+- Withdrawal of consent, where applicable.
+- Grievance redressal.
+- Other rights available under applicable law.
+
+J. Children's Data
+State that the academic prototype is designed for adult users. Do not knowingly collect children's personal data. Apply any legally required child-data protections before allowing minors to use a production version.
+
+K. Cookies and Analytics
+Explain any cookies or analytics actually used. Provide controls where applicable. Do not invent analytics providers.
+
+L. Data Breach and Security Incidents
+Explain how users can report a suspected breach and how the platform will assess and handle security incidents under applicable requirements.
+
+M. Policy Changes
+Display the effective date and latest revision date.
+
+N. Contact and Grievance
+Email: rathikapriyanka0206@gmail.com
+Phone: 66660 99880
+
+Provide a grievance submission form and case reference number.
+
+Do not claim that the platform is a registered Consent Manager or has an appointed statutory Data Protection Officer unless this is actually established.
+
+## 19. TERMS AND CONDITIONS
+
+Create a separate Terms and Conditions page.
+
+Include:
+
+1. Acceptance of Terms.
+2. Platform Purpose.
+3. Academic Prototype Disclaimer.
+4. User Accounts.
+5. Role-Based Access.
+6. User Responsibilities.
+7. Accuracy of Submitted Information.
+8. Document Upload Rules.
+9. Intellectual Property.
+10. AI-Generated Information Disclaimer.
+11. OCR and Document Verification Limitations.
+12. Blockchain Evidence Integrity Limitations.
+13. Financial Calculator Disclaimer.
+14. No Payment Processing.
+15. No Legal Advice.
+16. No Government Affiliation.
+17. Acceptable Use.
+18. Account Suspension.
+19. Limitation of Liability, subject to applicable law.
+20. Changes to Terms.
+21. Contact Information.
+
+Explicitly state:
+
+"RERA TRACK is an independent academic prototype. It is not affiliated with, authorised by or operated by the Tamil Nadu Real Estate Regulatory Authority or any government department."
+
+Do not include misleading clauses that claim to remove rights that cannot legally be waived.
+
+## 20. CONSENT AND PRIVACY CONTROLS
+
+During sign-up, display:
+- Terms and Conditions acceptance.
+- Privacy Notice acknowledgement.
+- Separate optional consent controls where appropriate.
+
+Store:
+- User ID.
+- Consent category.
+- Consent version.
+- Timestamp.
+- Choice.
+- Withdrawal timestamp, where applicable.
+
+Create account settings for:
+- View Privacy Policy.
+- View Terms.
+- Download personal information where supported.
+- Update personal details.
+- Manage optional consent.
+- Submit correction request.
+- Submit deletion request.
+- Submit grievance.
+- Close account.
+
+Never treat accepting Terms as automatic consent for every optional purpose.
+
+## 21. CONTACT AND ABOUT PAGES
+
+About page should explain:
+
+RERA TRACK is an academic RegTech project focused on improving regulatory information organisation, document verification and financial evidence monitoring in Tamil Nadu's real-estate sector.
+
+Include:
+- Project title.
+- Project purpose.
+- Real estate + RegTech + FinTech domain.
+- Central Act and Tamil Nadu Rules.
+- Four platform foundations.
+- Eight main modules.
+- Creator and administrator details.
+
+Contact page:
+Creator: Rathika Priyanka S A
+Email: rathikapriyanka0206@gmail.com
+Phone: 66660 99880
+
+Include a working contact form with:
+- Name.
+- Email.
+- Subject.
+- Message.
+- Submission confirmation.
+
+Do not expose submitted contact messages publicly.
+
+## 22. DATABASE AND DATA RELATIONSHIPS
+
+Create a connected data model for:
+
+- Users.
+- Roles.
+- Permissions.
+- Projects.
+- Promoters.
+- Buyers.
+- Project stages.
+- Project milestones.
+- Regulatory provisions.
+- Rule versions.
+- Project-rule mappings.
+- Document requirements.
+- Uploaded documents.
+- OCR extracted fields.
+- Verification results.
+- Blockchain hashes.
+- Financial evidence.
+- Buyer payments.
+- Interest calculations.
+- Refund records.
+- Compliance checks.
+- Compliance statuses.
+- Risk alerts.
+- Corrective actions.
+- Disclosure records.
+- Generated reports.
+- Audit events.
+- Privacy notices.
+- Consent records.
+- Grievances.
+
+All records must connect to the correct project and authorised user.
+
+Implement secure file access and server-side permissions.
+
+Use unique IDs and timestamps.
+
+Do not store sensitive documents in publicly accessible folders.
+
+## 23. NAVIGATION STRUCTURE
+
+Main sidebar order:
+
+1. Dashboard.
+2. Project Management.
+3. Regulatory Intelligence.
+4. Document Management.
+5. Financial Compliance.
+6. Compliance Monitoring.
+7. Risk Alerts and Corrective Actions.
+8. Regulatory Disclosures and Reports.
+9. Property Information.
+
+Additional services:
+- AI Regulatory Assistant.
+- Amendment Simulator.
+- Blockchain Evidence History.
+- Profile and Security.
+- Privacy Centre.
+- Help and Support.
+
+Admin-only navigation:
+- User Management.
+- Regulatory Database.
+- Rule Mapping.
+- Verification Review.
+- Risk Review.
+- Audit Logs.
+- Platform Settings.
+
+Every module must include:
+- Breadcrumbs.
+- Back.
+- Next Step where relevant.
+- Save Progress.
+- Return to Project Workspace.
+- Selected project indicator.
+- Relevant stage indicator.
+
+Do not force users to return to the home page between workflow steps.
+
+## 24. WORKING FUNCTIONALITY REQUIREMENTS
+
+The application must implement real interactions.
+
+Required:
+- Registration and login.
+- OTP demo or supported verification.
+- Role-based dashboards.
+- Project creation and selection.
+- Project editing.
+- Regulatory requirement filtering.
+- Document upload.
+- Sample document previews.
+- OCR extraction where supported.
+- Field comparison.
+- Compliance status calculation.
+- Risk score calculation.
+- Corrective action assignment.
+- Corrective document upload.
+- Reverification.
+- Financial record entry.
+- Indicative calculators.
+- Report generation.
+- Audit trail.
+- Privacy consent recording.
+- Grievance submission.
+- Secure logout.
+
+Every button must perform its advertised action.
+
+Do not create buttons that do nothing.
+
+Show useful loading, success, error and empty states.
+
+Validate user input.
+
+Preserve user work when moving between modules.
+
+## 25. SECURITY AND RELIABILITY
+
+Implement:
+- Secure authentication.
+- Server-side authorisation.
+- Role-based access.
+- Input validation.
+- File type and size checks.
+- File access restrictions.
+- Secure session management.
+- Protected admin routes.
+- Audit history.
+- Safe error messages.
+- Backup and recovery strategy.
+- Rate limiting where supported.
+- Protection against common web vulnerabilities.
+
+Never:
+- Hardcode passwords.
+- Expose private API keys.
+- Trust client-side role values.
+- Allow unrestricted document downloads.
+- Store actual payment credentials.
+- Use real personal information in demo records.
+
+## 26. FINAL ACCEPTANCE TESTS
+
+Before completing development, test these workflows.
+
+TEST 1 — Builder:
+Create a project → Identify rules → View Rule 3 checklist → Upload sample land document → Run OCR → Compare project details → Generate compliance result.
+
+TEST 2 — Mismatch:
+Upload inconsistent document → Detect mismatch → Generate risk alert → Assign corrective action → Upload correction → Recheck → Update status.
+
+TEST 3 — Financial:
+Record separate-account evidence → Upload supporting certificates → View financial monitoring report.
+
+TEST 4 — Buyer:
+Search project → View disclosures → Open agreement information → Record payment → Upload receipt → View payment reconciliation.
+
+TEST 5 — Admin:
+Manage users → Review flagged documents → Maintain rule mappings → View audit history.
+
+TEST 6 — Privacy:
+Open Privacy Policy → Accept notice → View consent records → Change optional consent → Submit grievance → Request account deletion.
+
+TEST 7 — Design:
+Verify all feature-specific images and illustrations load correctly.
+Verify the radar shows actual risk data.
+Verify charts use actual stored project information.
+Verify mobile responsiveness.
+
+## 27. DEVELOPMENT ORDER
+
+Implement in this order:
+
+Phase 1 — Inspect existing application and improve design system.
+
+Phase 2 — Authentication, role permissions and dashboard.
+
+Phase 3 — Project Management.
+
+Phase 4 — Regulatory Intelligence and rule mapping.
+
+Phase 5 — Document Management, OCR and verification.
+
+Phase 6 — Financial Compliance.
+
+Phase 7 — Compliance Monitoring.
+
+Phase 8 — Risk Radar and Corrective Actions.
+
+Phase 9 — Disclosures, reports and audit history.
+
+Phase 10 — Property Information and Admin.
+
+Phase 11 — Privacy Policy, Terms, consent and grievance centre.
+
+Phase 12 — AI assistant, blockchain integrity, 2FA and amendment simulator.
+
+Phase 13 — Full testing and refinement.
+
+Do not implement all features as disconnected mockups.
+
+Build a working vertical workflow first and connect every subsequent module to the same project data.
+
+## 28. FINAL QUALITY EXPECTATION
+
+The finished application should look and behave like a professional RegTech product suitable for a final-year Financial Technology project presentation.
+
+It must have:
+- Distinctive premium dark design.
+- Feature-specific illustrations.
+- Interactive risk radar.
+- Professional document scanning interface.
+- Regulatory intelligence visualisation.
+- Financial analytics.
+- Working compliance workflows.
+- Correct legal references.
+- Buyer and builder role separation.
+- Secure admin functionality.
+- Privacy and terms pages.
+- Working reports.
+- Responsive layouts.
+
+The final product must demonstrate the complete journey:
+
+PROJECT CREATION
+→ REGULATORY INTELLIGENCE
+→ DOCUMENT REQUIREMENTS
+→ DOCUMENT UPLOAD
+→ OCR AND VERIFICATION
+→ FINANCIAL MONITORING
+→ COMPLIANCE STATUS
+→ RISK DETECTION
+→ CORRECTIVE ACTION
+→ REVERIFICATION
+→ FINAL REPORT.
+
+**Build RERA TRACK as one connected regulatory compliance platform, not a collection of decorative dashboard pages.**
